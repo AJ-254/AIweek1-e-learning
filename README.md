@@ -40,6 +40,7 @@ AIweek1-e-learning/
 
 ## 📸 Screenshots
 <img src="img.png" alt="Screenshot on the elearning webpage">
+
 ---
 
 ## ⚠️ Disclaimer
